@@ -36,7 +36,6 @@ Currently expanding my knowledge of **software architecture, Docker, CI/CD and c
 **AI-Assisted Development**
 
 - Claude Code
-- OpenCode
 
 ---
 
