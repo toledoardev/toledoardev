@@ -1,37 +1,54 @@
-# Welcome, I'm Alejandro Toledo
+# Alejandro Toledo
 
-### About Me
-I'm a Full Stack Developer specialized in .NET and Angular.  
-I enjoy building things and learning new technologies.  
-Currently focused on learning software architecture and design patterns. 
+### Full Stack Developer | .NET | Angular | AI-Assisted Development
 
-### Technologies
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=angular" height="40" alt="angular logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dotnet logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="cs logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=cypress" height="40" alt="claude logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=gitlab" height="40" alt="gitlab logo"/>
-  <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"/>
-<div/>
+I'm a Full Stack Developer focused on building and evolving business applications using **.NET, C#, Angular and TypeScript**.
 
+I have experience developing REST APIs, integrating systems, modernizing legacy applications and delivering features across backend and frontend layers.
 
-### Contact Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandrotoledodev/)
+I incorporate AI-assisted development into my workflow to improve productivity, explore solutions, and accelerate software delivery while maintaining a focus on code quality and maintainability.
+
+Currently expanding my knowledge of **software architecture, Docker, CI/CD and cloud technologies**.
+
+---
+
+### Tech Stack
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=dotnet,cs" height="40" alt="Backend technologies"/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,tailwind" height="40" alt="Frontend technologies"/>
+
+**Databases & Messaging**
+
+<img src="https://skillicons.dev/icons?i=postgres" height="40" alt="Database technologies"/>
+
+- NHibernate
+- RabbitMQ
+
+**DevOps & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,gitlab,github,postman" height="40" alt="Development tools"/>
+
+**AI-Assisted Development**
+
+- Claude Code
+- OpenCode
+
+---
+
+### Currently Learning
+
+- Software Architecture & Design Patterns
+- Docker & Containerization
+- GitHub Actions & CI/CD
+- Microsoft Azure
+
+---
+
+### Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandrotoledodev/)
