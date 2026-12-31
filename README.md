@@ -1,6 +1,6 @@
 # Alejandro Toledo
 
-### Full Stack Software Developer | .NET | Angular | AI-Assisted Development
+### Full Stack Developer | .NET | Angular | AI-Assisted Development
 
 I'm a Full Stack Developer focused on building and evolving business applications using **.NET, C#, Angular and TypeScript**.
 
